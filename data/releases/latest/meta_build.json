@@ -1,5 +1,5 @@
 {
-  "build_timestamp": "2026-11-29T04:50:56.512566+00:00",
+  "build_timestamp": "2026-12-06T05:03:59.854123+00:00",
   "versao_metodologia": "v0.8.1",
   "status_metodologia": "Experimental — Normalização Relativa por Percentis (P5–P95)",
   "regras_inegociaveis": [
@@ -1589,7 +1589,7 @@
       "bytes": 12015
     },
     "data/processed/dim_municipio.parquet": {
-      "sha256": "068ad3d1362e90f5c029596095285f4acb7e5436c96f98e93a992f66525ad632",
+      "sha256": "101b6e2bedb594723bc6a7a102d97562f091c8791d773c521f683d52bcd2ac85",
       "bytes": 202539
     },
     "data/processed/serie_anual_sim_sinasc.parquet": {

@@ -32,7 +32,7 @@
     "bytes": 12015
   },
   "data/processed/dim_municipio.parquet": {
-    "sha256": "068ad3d1362e90f5c029596095285f4acb7e5436c96f98e93a992f66525ad632",
+    "sha256": "101b6e2bedb594723bc6a7a102d97562f091c8791d773c521f683d52bcd2ac85",
     "bytes": 202539
   },
   "data/processed/serie_anual_sim_sinasc.parquet": {
